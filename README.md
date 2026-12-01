@@ -101,7 +101,7 @@ ________________________________________<br>
 
 •	show ip route<br>
 
-
+<img width="959" height="505" alt="image" src="https://github.com/user-attachments/assets/d0b2f33d-0193-4770-a6e3-6389fd5f8569" />
 
 •	Successful pings: PC-A → PC-B, PC-A → ISP Server<br>
 
