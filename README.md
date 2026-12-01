@@ -1,5 +1,5 @@
 # Ex. No: 9 - Packet Tracer: Subnet an IPv4 Network
-# Date: ___________
+# Date: 01-12-2026
 ________________________________________ <br>
 # Objective
 Design, configure, and verify an IPv4 subnetting scheme in Cisco Packet Tracer.<br>
@@ -20,7 +20,9 @@ ________________________________________
 •	Serial DCE/DTE cable for WAN link<br>
 ________________________________________<br>
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot showing CustomerRouter → LAN-A Switch → PC-A, CustomerRouter → LAN-B Switch → PC-B, and ISP side with Router, Switch, Workstation, Server, and Serial link.)<br>
+
+<img width="959" height="501" alt="image" src="https://github.com/user-attachments/assets/6816ea44-e689-4a03-8360-f4289e475397" />
+
 ________________________________________<br>
 # Addressing Table
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
@@ -94,8 +96,22 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on CustomerRouter<br>
+
+<img width="959" height="505" alt="image" src="https://github.com/user-attachments/assets/e664370c-1584-46c9-8362-8900808bff7f" />
+
 •	show ip route<br>
+
+
+
 •	Successful pings: PC-A → PC-B, PC-A → ISP Server<br>
+
+
+<img width="959" height="502" alt="image" src="https://github.com/user-attachments/assets/d38d9035-9c84-4be6-8d82-ba6223795768" />
+
+
+<img width="959" height="502" alt="image" src="https://github.com/user-attachments/assets/d0900589-b7bf-4403-b32b-f7cc2400c11f" />
+
+
 ________________________________________<br>
 # Result
 The IPv4 subnetting scheme was successfully designed and implemented. Router, switches, and PCs were configured with correct addressing. Connectivity within LANs, across subnets, and to ISP devices was verified using ping and show commands.<br>
